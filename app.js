@@ -80,11 +80,14 @@ contactForm.addEventListener("submit", (event) => {
   const interestLabel =
     contactForm.elements.interest.selectedOptions[0].textContent;
   const subject = `Микроигольный пластырь · ${interestLabel}`;
+  const company = values.get("company").trim();
+  const companyLine = company ? [`Компания / бренд: ${company}`] : [];
   const body = [
     "Здравствуйте!",
     "",
     `Меня зовут ${values.get("name").trim()}.`,
     `Мой email: ${values.get("email").trim()}`,
+    ...companyLine,
     `Интересует: ${interestLabel}.`,
     "",
     values.get("message").trim(),
