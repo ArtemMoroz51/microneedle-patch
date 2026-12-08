@@ -2046,9 +2046,6 @@ thead th {
 .faq-group-title + details {
   border-top: 1px solid var(--line);
 }
-.customer-questions {
-  margin-top: 42px;
-}
 
 @media (max-width: 950px) {
   .why-section,
