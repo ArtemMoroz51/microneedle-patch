@@ -44,7 +44,7 @@ const contactStatus = document.querySelector("#contact-status");
 const preparedMessage = document.querySelector("#prepared-message");
 const retryEmail = document.querySelector("#retry-email");
 const copyMessage = document.querySelector("#copy-message");
-const recipient = "polozovadashuta@gmail.com";
+const recipient = "dasha_polozova@niuitmo.ru";
 let contactOpener;
 
 document.querySelectorAll("[data-contact]").forEach((button) => {
@@ -111,6 +111,6 @@ copyMessage.addEventListener("click", async () => {
     preparedMessage.focus();
     preparedMessage.select();
     contactStatus.textContent =
-      "Выделили текст заявки. Скопируйте его и отправьте на polozovadashuta@gmail.com.";
+      `Выделили текст заявки. Скопируйте его и отправьте на ${recipient}.`;
   }
 });
